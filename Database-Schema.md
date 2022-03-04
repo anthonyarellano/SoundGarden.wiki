@@ -1,1 +1,1 @@
-DB Diagram# 
+# DB Diagram
