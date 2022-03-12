@@ -1,5 +1,5 @@
 ## 1. Hosting on Heroku
-* Live link will be available to view application.
+* [Live link](https://sound-garden.herokuapp.com) will be available to view application.
 
 ## 2. Create new account, login, and demo login.
 * Unregistered users can create an account or use the demo user login feature.
